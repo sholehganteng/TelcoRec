@@ -102,11 +102,11 @@ function renderProductContent() {
 
 function renderAboutContent() {
   // Tentukan path gambar spesifik
-  const annisaImagePath = "/projectgas/projekgas/public/image/Annisa.jpeg";
-  const sholehImagePath = "/projectgas/projekgas/public/image/Sholeh.jpeg";
-  const NitaImagePath = "/projectgas/projekgas/public/image/Nita.jpeg";
-  const IbnulImagePath = "/projectgas/projekgas/public/image/Ibnul.jpeg";
-  const MikeImagePath = "/projectgas/projekgas/public/image/Mike.jpg";
+  const annisaImagePath = "/public/image/Annisa.jpeg";
+  const sholehImagePath = "/public/image/Sholeh.jpeg";
+  const NitaImagePath = "/public/image/Nita.jpeg";
+  const IbnulImagePath = "public/image/Ibnul.jpeg";
+  const MikeImagePath = "/public/image/Mike.jpg";
 
   const teamMembers = [
     {
@@ -115,7 +115,8 @@ function renderAboutContent() {
       // Gunakan foto Sholeh yang spesifik
       image: annisaImagePath,
       linkedin: "https://www.linkedin.com/in/annisa-tasya-salsabila-4b63a92b4/",
-      instagram: "https://www.instagram.com/annisaatsy?igsh=MWwxZXlkOWdhbzhwaw%3D%3D&utm_source=qr",
+      instagram:
+        "https://www.instagram.com/annisaatsy?igsh=MWwxZXlkOWdhbzhwaw%3D%3D&utm_source=qr",
     },
     {
       name: "Noor Senita S",
@@ -128,7 +129,8 @@ function renderAboutContent() {
       name: "M. Sholeh",
       role: "Frontend & Backend",
       image: sholehImagePath,
-      linkedin:"https://www.linkedin.com/in/m-sholeh-654152353?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      linkedin:
+        "https://www.linkedin.com/in/m-sholeh-654152353?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       instagram: "https://www.instagram.com/rembo_jw?igsh=cGYzMDVkOGcwaGhp",
     },
     {
@@ -142,8 +144,10 @@ function renderAboutContent() {
       name: "Michael Elbert J",
       role: "Machine Learning",
       image: MikeImagePath,
-      linkedin: "https://www.linkedin.com/in/michael-elbert-justian-aa2481239?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      instagram: "https://www.instagram.com/michael_ej1?igsh=MXI0YjZlNTFldTVheg==",
+      linkedin:
+        "https://www.linkedin.com/in/michael-elbert-justian-aa2481239?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      instagram:
+        "https://www.instagram.com/michael_ej1?igsh=MXI0YjZlNTFldTVheg==",
     },
   ];
 
